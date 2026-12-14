@@ -114,5 +114,4 @@ El orquestador src/parsers/index.js detecta la familia y enruta la trama.
 
 ## Licencia
 
-Uso estrictamente personal y privado. Desarrollado para **Transportes Garza Leal**.
-
+Uso estrictamente personal y privado. 
